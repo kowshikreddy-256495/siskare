@@ -1,0 +1,5 @@
+node_modules/
+KARE-SIS-Website.zip
+.system_generated/
+.DS_Store
+*.log
